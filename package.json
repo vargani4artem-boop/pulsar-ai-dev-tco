@@ -1,0 +1,23 @@
+{
+  "name": "pulsar-ai-dev-tco",
+  "main": "./lib/index.js",
+  "version": "1.0.0",
+  "description": "Deterministic unit-economics and retry-multiplier TCO estimator for AI app builders (v0, Bolt.new, Lovable) and generative video workflows (Sora, Runway Gen-3, Kling AI).",
+  "keywords": [
+    "ai-tco",
+    "unit-economics",
+    "saas-benchmarks",
+    "v0",
+    "bolt-new",
+    "lovable",
+    "generative-video",
+    "cost-modeling"
+  ],
+  "repository": "https://github.com/vargani4artem-boop/pulsar-ai-dev-tco",
+  "homepage": "https://aisaascompass.com/articles/v0-by-vercel-vs-bolt-new-vs-lovable/",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  },
+  "dependencies": {}
+}
